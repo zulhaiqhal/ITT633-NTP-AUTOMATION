@@ -1,0 +1,217 @@
+2026-11-27 16:44:48 [INFO] Connecting to 192.168.100.1
+2026-11-27 16:44:48 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:44:49 [INFO] Authentication (password) successful!
+2026-11-27 16:44:52 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 16:44:52 [INFO] Connecting to 192.168.100.2
+2026-11-27 16:44:52 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:44:53 [INFO] Authentication (password) successful!
+2026-11-27 16:44:56 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 16:44:56 [INFO] Connecting to 192.168.100.3
+2026-11-27 16:44:56 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:44:57 [INFO] Authentication (password) successful!
+2026-11-27 16:45:00 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 16:45:00 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 16:52:20 [INFO] Connecting to 192.168.100.1
+2026-11-27 16:52:20 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:52:21 [INFO] Authentication (password) successful!
+2026-11-27 16:52:24 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 16:52:24 [INFO] Connecting to 192.168.100.2
+2026-11-27 16:52:24 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:52:24 [INFO] Authentication (password) successful!
+2026-11-27 16:52:28 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 16:52:28 [INFO] Connecting to 192.168.100.3
+2026-11-27 16:52:28 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 16:52:28 [INFO] Authentication (password) successful!
+2026-11-27 16:52:32 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 16:52:32 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:02:50 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:02:50 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:02:50 [INFO] Authentication (password) successful!
+2026-11-27 17:02:53 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:02:54 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:02:54 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:02:54 [INFO] Authentication (password) successful!
+2026-11-27 17:02:57 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:02:57 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:02:57 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:02:58 [INFO] Authentication (password) successful!
+2026-11-27 17:03:01 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 17:03:01 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:07:03 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:07:03 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:07:04 [INFO] Authentication (password) successful!
+2026-11-27 17:07:06 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:07:06 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:07:07 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:07:07 [INFO] Authentication (password) successful!
+2026-11-27 17:07:09 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:07:10 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:07:10 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:07:10 [INFO] Authentication (password) successful!
+2026-11-27 17:07:13 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 17:07:13 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:17:31 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:17:31 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:17:31 [INFO] Authentication (password) successful!
+2026-11-27 17:17:34 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:17:34 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:17:44 [ERROR] Failed to configure 192.168.100.2: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.2:22
+
+
+2026-11-27 17:17:44 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:17:54 [ERROR] Failed to configure 192.168.100.3: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.3:22
+
+
+2026-11-27 17:17:54 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:18:28 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:18:29 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:18:29 [INFO] Authentication (password) successful!
+2026-11-27 17:18:31 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:18:32 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:18:42 [ERROR] Exception (client): Error reading SSH protocol banner
+2026-11-27 17:18:42 [ERROR] Failed to configure 192.168.100.2: Paramiko: 'No existing session' error: try increasing 'conn_timeout' to 15 seconds or larger.
+2026-11-27 17:18:42 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:18:42 [ERROR] Traceback (most recent call last):
+2026-11-27 17:18:42 [ERROR]   File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2369, in _check_banner
+2026-11-27 17:18:42 [ERROR]     buf = self.packetizer.readline(timeout)
+2026-11-27 17:18:42 [ERROR]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-27 17:18:42 [ERROR]   File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\packet.py", line 395, in readline
+2026-11-27 17:18:42 [ERROR]     buf += self._read_timeout(timeout)
+2026-11-27 17:18:42 [ERROR]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-27 17:18:42 [ERROR]   File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\packet.py", line 670, in _read_timeout
+2026-11-27 17:18:42 [ERROR]     raise EOFError()
+2026-11-27 17:18:42 [ERROR] EOFError
+2026-11-27 17:18:42 [ERROR] 
+2026-11-27 17:18:42 [ERROR] During handling of the above exception, another exception occurred:
+2026-11-27 17:18:42 [ERROR] 
+2026-11-27 17:18:42 [ERROR] Traceback (most recent call last):
+2026-11-27 17:18:42 [ERROR]   File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2185, in run
+2026-11-27 17:18:42 [ERROR]     self._check_banner()
+2026-11-27 17:18:42 [ERROR]   File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2373, in _check_banner
+2026-11-27 17:18:42 [ERROR]     raise SSHException(
+2026-11-27 17:18:42 [ERROR] paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+2026-11-27 17:18:42 [ERROR] 
+2026-11-27 17:18:52 [ERROR] Failed to configure 192.168.100.3: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.3:22
+
+
+2026-11-27 17:18:52 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:19:02 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:19:02 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:19:03 [INFO] Authentication (password) successful!
+2026-11-27 17:19:05 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:19:06 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:19:06 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:19:06 [INFO] Authentication (password) successful!
+2026-11-27 17:19:09 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:19:09 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:19:19 [ERROR] Failed to configure 192.168.100.3: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.3:22
+
+
+2026-11-27 17:19:19 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:22:02 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:22:02 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:22:02 [INFO] Authentication (password) successful!
+2026-11-27 17:22:05 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:22:05 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:22:05 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:22:06 [INFO] Authentication (password) successful!
+2026-11-27 17:22:08 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:22:09 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:22:19 [ERROR] Failed to configure 192.168.100.3: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.3:22
+
+
+2026-11-27 17:22:19 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:30:25 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:30:25 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:30:26 [INFO] Authentication (password) successful!
+2026-11-27 17:30:28 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:30:29 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:30:29 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:30:29 [INFO] Authentication (password) successful!
+2026-11-27 17:30:32 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:30:32 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:30:42 [ERROR] Failed to configure 192.168.100.3: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.100.3:22
+
+
+2026-11-27 17:30:42 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:31:15 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:31:15 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:31:15 [INFO] Authentication (password) successful!
+2026-11-27 17:31:18 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:31:18 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:31:18 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:31:18 [INFO] Authentication (password) successful!
+2026-11-27 17:31:21 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:31:21 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:31:21 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:31:22 [INFO] Authentication (password) successful!
+2026-11-27 17:31:24 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 17:31:25 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:33:17 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:33:17 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:33:17 [INFO] Authentication (password) successful!
+2026-11-27 17:33:20 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:33:20 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:33:20 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:33:21 [INFO] Authentication (password) successful!
+2026-11-27 17:33:23 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:33:24 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:33:24 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:33:24 [INFO] Authentication (password) successful!
+2026-11-27 17:33:27 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 17:33:27 [INFO] Audit report generated: ntp_audit_report.csv
+2026-11-27 17:53:47 [INFO] Connecting to 192.168.100.1
+2026-11-27 17:53:47 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:53:48 [INFO] Authentication (password) successful!
+2026-11-27 17:53:50 [INFO] NTP configured and saved to NVRAM on 192.168.100.1
+2026-11-27 17:53:51 [INFO] Connecting to 192.168.100.2
+2026-11-27 17:53:51 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:53:51 [INFO] Authentication (password) successful!
+2026-11-27 17:53:54 [INFO] NTP configured and saved to NVRAM on 192.168.100.2
+2026-11-27 17:53:54 [INFO] Connecting to 192.168.100.3
+2026-11-27 17:53:54 [INFO] Connected (version 2.0, client Cisco-1.25)
+2026-11-27 17:53:54 [INFO] Authentication (password) successful!
+2026-11-27 17:53:57 [INFO] NTP configured and saved to NVRAM on 192.168.100.3
+2026-11-27 17:53:57 [INFO] Audit report generated: ntp_audit_report.csv

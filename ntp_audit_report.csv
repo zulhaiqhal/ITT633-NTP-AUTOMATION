@@ -1,0 +1,4 @@
+Timestamp,Device_IP,Sync_Status,Stratum,Active_Peer,Compliance_Status
+2026-11-27 17:53:51,192.168.100.1,Synchronized,3,192.168.100.254,No Drift (Compliant)
+2026-11-27 17:53:54,192.168.100.2,Unsynchronized,N/A,None,Drift Detected
+2026-11-27 17:53:57,192.168.100.3,Synchronized,3,192.168.100.254,No Drift (Compliant)

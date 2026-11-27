@@ -1,0 +1,37 @@
+! ==========================================
+! 1. NTP-Server (Stratum 2 Master Clock)
+! ==========================================
+enable
+configure terminal
+hostname NTP-Server
+interface GigabitEthernet0/0
+ ip address 192.168.100.254 255.255.255.0
+ no shutdown
+ exit
+clock set 17:00:00 27 Nov 2026
+ntp master 2
+end
+write memory
+
+! ==========================================
+! 2. Managed Routers Baseline (R1, R2, R3)
+! Change <HOSTNAME> & <HOST_IP>:
+! R1 = 192.168.100.1 | R2 = 192.168.100.2 | R3 = 192.168.100.3
+! ==========================================
+enable
+configure terminal
+hostname <HOSTNAME>
+ip domain-name lab.local
+username admin privilege 15 secret cisco
+crypto key generate rsa modulus 2048
+ip ssh version 2
+interface GigabitEthernet0/0
+ ip address <HOST_IP> 255.255.255.0
+ no shutdown
+ exit
+line vty 0 4
+ login local
+ transport input ssh
+ exit
+end
+write memory
